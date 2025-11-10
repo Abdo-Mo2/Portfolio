@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Graphic Designer</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="Imges/Logos/stumbleupon.png">
+    <!-- FontAwesome CSS -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Tailwind CSS Play CDN -->
+    <script src="css/tailwind.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white dark:bg-gray-900 shadow-md z-50 transition-colors duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between relative">
+                <div class="flex items-center">
+                    <img src="Imges/Logos/vimeo.png" alt="Logo" class="h-8 w-auto object-contain">
+                </div>
+                <ul id="navLinks" class="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">
+                    <li><a href="#home" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a></li>
+                    <li><a href="#skills" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">Skills</a></li>
+                    <li><a href="#services" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a></li>
+                    <li><a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a></li>
+                </ul>
+                <div class="flex items-center gap-4">
+                    <button id="darkModeToggle" class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-yellow-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition flex items-center justify-center">
+                        <i id="darkModeIcon" class="fas fa-moon text-lg"></i>
+                    </button>
+                    <button id="mobileMenuButton" class="md:hidden text-gray-700 dark:text-gray-300">
+                        <i id="menuIcon" class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Dropdown Menu -->
+            <div id="mobileMenu" class="hidden md:hidden absolute top-full left-0 w-full bg-white dark:bg-gray-900 shadow-lg border-t border-gray-200 dark:border-gray-700">
+                <ul class="flex flex-col py-4">
+                    <li><a href="#home" class="block px-6 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a></li>
+                    <li><a href="#skills" class="block px-6 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Skills</a></li>
+                    <li><a href="#services" class="block px-6 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a></li>
+                    <li><a href="#contact" class="block px-6 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main/Hero Section -->
+    <section id="home" class="pt-24 pb-16 bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-800 dark:to-gray-900 min-h-screen flex items-center transition-colors duration-300">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="w-full md:w-1/2 text-center md:text-left">
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-800 dark:text-white mb-6">
+                        Hi, I'm a <span class="text-blue-600 dark:text-blue-400">Graphic Designer</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                        I'm a passionate graphic designer with expertise in creating stunning visual designs. 
+                        I specialize in branding, digital art, and creative solutions that bring ideas to life. 
+                        With a keen eye for detail and a love for innovation, I transform concepts into 
+                        compelling visual experiences.
+                    </p>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="#contact" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition shadow-lg">
+                            Get In Touch
+                        </a>
+                        <a href="#services" class="bg-white dark:bg-gray-800 text-blue-600 dark:text-blue-400 px-8 py-3 rounded-lg border-2 border-blue-600 dark:border-blue-400 hover:bg-blue-50 dark:hover:bg-gray-700 transition">
+                            View My Work
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <img src="Imges/Person/header-bg.jpg" alt="Graphic Designer" 
+                             class="rounded-2xl shadow-2xl w-full max-w-md object-cover">
+                        <div class="absolute -bottom-6 -right-6 bg-blue-600 dark:bg-blue-500 text-white p-6 rounded-lg shadow-xl">
+                            <div class="text-3xl font-bold">5+</div>
+                            <div class="text-sm">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white dark:bg-gray-800 transition-colors duration-300">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 dark:text-white mb-4">My Skills</h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
+                I work with industry-standard tools and software to deliver exceptional design solutions
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+                <!-- Adobe Photoshop -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <img src="Imges/Icons/photoshop.png" alt="Photoshop" class="w-16 h-16 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300 object-contain">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Photoshop</span>
+                </div>
+                <!-- Adobe Illustrator -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <img src="Imges/Icons/illustrator.png" alt="Illustrator" class="w-16 h-16 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300 object-contain">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Illustrator</span>
+                </div>
+                <!-- Adobe InDesign -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <img src="Imges/Icons/indesign.png" alt="InDesign" class="w-16 h-16 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300 object-contain">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">InDesign</span>
+                </div>
+                <!-- Adobe Lightroom -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <img src="Imges/Icons/photoshop-lightroom.png" alt="Lightroom" class="w-16 h-16 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300 object-contain">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Lightroom</span>
+                </div>
+                <!-- Figma -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <img src="Imges/Icons/figma.png" alt="Figma" class="w-16 h-16 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300 object-contain">
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Figma</span>
+                </div>
+                <!-- Sketch -->
+                <div class="flex flex-col items-center p-6 bg-gray-50 dark:bg-gray-700 rounded-xl hover:shadow-lg transition cursor-pointer group">
+                    <i class="fas fa-palette text-6xl text-yellow-600 dark:text-yellow-400 mb-4 md:grayscale group-hover:grayscale-0 group-hover:scale-110 transition duration-300"></i>
+                    <span class="text-sm font-semibold text-gray-700 dark:text-gray-200">Sketch</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 dark:text-white mb-4">My Works</h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
+                Explore my portfolio across different industries and design styles
+            </p>
+
+            <!-- Tech Works -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-semibold text-gray-800 dark:text-white mb-8 text-center">Tech</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Tech/work-1.jpg', 'Tech Project 1')">
+                            <img src="Imges/Works/Tech/work-1.jpg" alt="Tech Work 1" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Tech Project 1</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Modern UI/UX design for tech startup</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Tech/4.jpg', 'Tech Project 2')">
+                            <img src="Imges/Works/Tech/4.jpg" alt="Tech Work 2" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Tech Project 2</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Brand identity for software company</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Tech/work-6.jpg', 'Tech Project 3')">
+                            <img src="Imges/Works/Tech/work-6.jpg" alt="Tech Work 3" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Tech Project 3</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Digital marketing materials</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fashion Works -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-semibold text-gray-800 dark:text-white mb-8 text-center">Fashion</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Fashion/27791_21279748_3670233_51ca7bab_image.jpg', 'Fashion Project 1')">
+                            <img src="Imges/Works/Fashion/27791_21279748_3670233_51ca7bab_image.jpg" alt="Fashion Work 1" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Fashion Project 1</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Fashion brand identity design</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Fashion/c9235a191641571.Y3JvcCwxNjgzLDEzMTYsMCww.jpg', 'Fashion Project 2')">
+                            <img src="Imges/Works/Fashion/c9235a191641571.Y3JvcCwxNjgzLDEzMTYsMCww.jpg" alt="Fashion Work 2" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Fashion Project 2</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Editorial design for fashion magazine</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Fashion/Kazuhiro-Aihara_collide24_sn_ldw_r.jpg', 'Fashion Project 3')">
+                            <img src="Imges/Works/Fashion/Kazuhiro-Aihara_collide24_sn_ldw_r.jpg" alt="Fashion Work 3" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Fashion Project 3</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Fashion campaign visuals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Works -->
+            <div class="mb-16">
+                <h3 class="text-3xl font-semibold text-gray-800 dark:text-white mb-8 text-center">Business</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Business/work-2.jpg', 'Business Project 1')">
+                            <img src="Imges/Works/Business/work-2.jpg" alt="Business Work 1" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Business Project 1</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Corporate branding package</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Business/work-3.jpg', 'Business Project 2')">
+                            <img src="Imges/Works/Business/work-3.jpg" alt="Business Work 2" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Business Project 2</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Marketing collateral design</p>
+                        </div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition group">
+                        <div class="overflow-hidden cursor-pointer" onclick="openModal('Imges/Works/Business/work-4.jpg', 'Business Project 3')">
+                            <img src="Imges/Works/Business/work-4.jpg" alt="Business Work 3" 
+                                 class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">Business Project 3</h4>
+                            <p class="text-gray-600 dark:text-gray-300">Annual report design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white dark:bg-gray-800 transition-colors duration-300">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center text-gray-800 dark:text-white mb-4">Get In Touch</h2>
+            <p class="text-center text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
+                Have a project in mind? Let's work together to bring your vision to life
+            </p>
+            <div class="max-w-2xl mx-auto">
+                <form class="bg-gray-50 dark:bg-gray-700 p-8 rounded-xl shadow-lg">
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-700 dark:text-gray-200 font-semibold mb-2">Name</label>
+                        <input type="text" id="name" name="name" 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400 focus:border-transparent"
+                               placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-700 dark:text-gray-200 font-semibold mb-2">Email</label>
+                        <input type="email" id="email" name="email" 
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400 focus:border-transparent"
+                               placeholder="your.email@example.com" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 dark:text-gray-200 font-semibold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="5" 
+                                  class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 text-gray-800 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400 focus:border-transparent"
+                                  placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition shadow-lg font-semibold">
+                        Send Message
+                    </button>
+                </form>
+                <div class="mt-12 flex justify-center space-x-8">
+                    <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition">
+                        <i class="fab fa-linkedin text-3xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition">
+                        <i class="fab fa-behance text-3xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition">
+                        <i class="fab fa-dribbble text-3xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition">
+                        <i class="fab fa-instagram text-3xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 dark:bg-gray-900 text-white py-12 transition-colors duration-300">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Portfolio</h3>
+                    <p class="text-gray-400">
+                        Creating beautiful and impactful designs that tell your story.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#skills" class="hover:text-white transition">Skills</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i>email@example.com</li>
+                        <li><i class="fas fa-phone mr-2"></i>+123 456 7890</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Your City, Country</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal/Lightbox -->
+    <div id="imageModal" class="fixed inset-0 bg-black bg-opacity-75 dark:bg-opacity-90 z-50 hidden items-center justify-center p-4" onclick="closeModal()">
+        <div class="relative max-w-4xl w-full max-h-[90vh] flex items-center justify-center" onclick="event.stopPropagation()">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-white hover:text-gray-300 transition z-10 bg-black bg-opacity-50 rounded-full p-2">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <img id="modalImage" src="" alt="" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
